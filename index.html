@@ -100,10 +100,10 @@
                     </div>
                     
                     <div class="hero-socials" aria-label="Social links">
-                        <a href="https://github.com/heshankanishka831-cmd" target="_blank" rel="noopener" aria-label="GitHub">
+                        <a href="https://github.com/heshankanishka831-cmd" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                             <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
                         </a>
-                        <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                             <i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
                         </a>
                     </div>
@@ -431,7 +431,7 @@
                         </div>
                         <button type="submit" class="btn btn-primary">Send Message</button>
                     </form>
-                    <span id="msg" class="form-message"></span>
+                    <span id="msg" class="form-message" role="status" aria-live="polite"></span>
                 </div>
             </div>
         </div>
@@ -455,8 +455,8 @@
             <div class="footer-bottom">
                 <p>&copy; 2026 Heshan Kanishka Menikge. All Rights Reserved.</p>
                 <div class="footer-social-icons">
-                    <a href="https://github.com/heshankanishka831-cmd" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/heshankanishka831-cmd" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 </div>
             </div>
         </div>
@@ -485,7 +485,7 @@
                     'AI Service Advisor integration using Gemini API to suggest maintenance based on diagnostics'
                 ],
                 implementation: 'Built with React.js for the dynamic, responsive frontend SPA, Laravel for the RESTful API backend, and MySQL for the database. Designed with JWT-based authentication and secure session management. Inertia.js was used to bridge React and Laravel.',
-                github: 'https://github.com/heshankanishka831-cmd/My-Project-6',
+                github: 'https://github.com/heshankanishka831-cmd/drivemate-vehicle-service',
                 demo: ''
             },
             {
@@ -507,7 +507,7 @@
                     'Interactive dashboard showing occupancy rates and revenue analytics'
                 ],
                 implementation: 'Developed using the MERN stack. React.js for the dynamic web portal, Node.js and Express.js for the backend API services, and MongoDB with Mongoose ODM for flexible document schema modeling. Implemented Redux for global state management.',
-                github: 'https://github.com/heshankanishka831-cmd/My-Project-5',
+                github: 'https://github.com/heshankanishka831-cmd/tool-rental-management-system',
                 demo: ''
             },
             {
@@ -529,7 +529,7 @@
                     'Biometric authentication (FaceID/Fingerprint) for quick access'
                 ],
                 implementation: 'Developed in React Native using Expo SDK. Utilized Axios to consume backend Node.js APIs, React Navigation for tab/stack routing, and AsyncStorage for local caching. Shared database structure with the MERN Web application.',
-                github: 'https://github.com/heshankanishka831-cmd/My-Project-5',
+                github: 'https://github.com/heshankanishka831-cmd/tool-rental-management-system',
                 demo: ''
             },
             {
@@ -550,7 +550,7 @@
                     'Audit log recorder tracking all administrative actions for high security'
                 ],
                 implementation: 'Built on Java EE architecture. Java Servlets and JSP handle the MVC controller and view layers, with direct JDBC connectivity to a MySQL database. Structured security protocols were implemented to prevent unauthorized access and SQL injection.',
-                github: 'https://github.com/heshankanishka831-cmd/My-Project-4',
+                github: 'https://github.com/heshankanishka831-cmd/lanka-epassport-issuing-system',
                 demo: ''
             },
             {
@@ -592,7 +592,7 @@
                     'Responsive customer portal built with Thymeleaf'
                 ],
                 implementation: 'Built with Java Spring Boot backend framework. Utilized Spring Security for robust authentication and authorization. Used JPA/Hibernate for database operations with a MySQL database. Front-end dynamic pages rendered with Thymeleaf template engine.',
-                github: 'https://github.com/heshankanishka831-cmd/My-Project-2',
+                github: 'https://github.com/heshankanishka831-cmd/gym-membership-billing-system',
                 demo: ''
             },
             {
@@ -613,7 +613,7 @@
                     'Sharing capabilities for quiz results and achievements'
                 ],
                 implementation: 'Developed using pure Vanilla JavaScript, HTML5, and CSS3. Leveraged CSS transitions for animations, and local storage Web APIs to manage persistent scores without backend dependencies.',
-                github: 'https://github.com/heshankanishka831-cmd/My-Project-3',
+                github: 'https://github.com/heshankanishka831-cmd/general-knowledge-quiz-app',
                 demo: 'https://my-project-03-eta.vercel.app/'
             },
             {
@@ -673,7 +673,7 @@
                         </div>
                         <div class="project-footer">
                             <button onclick="openModal(${index})" class="btn btn-secondary"><i class="fas fa-circle-info"></i> Details</button>
-                            <a href="${project.github}" target="_blank" class="btn btn-primary" style="padding: 8px 12px; font-size: 13px; font-weight: 500;">
+                            <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 8px 12px; font-size: 13px; font-weight: 500;">
                                 <i class="fab fa-github"></i> Code
                             </a>
                         </div>
@@ -745,11 +745,11 @@
                 </div>
                 
                 <div class="modal-links-section">
-                    <a href="${project.github}" target="_blank" class="btn btn-primary">
+                    <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                         <i class="fab fa-github"></i> View GitHub Repository
                     </a>
                     ${project.demo ? `
-                    <a href="${project.demo}" target="_blank" class="btn btn-secondary">
+                    <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                         <i class="fas fa-external-link-alt"></i> View Live Demo
                     </a>` : ''}
                 </div>
@@ -893,14 +893,19 @@
         const scriptURL = 'https://script.google.com/macros/s/AKfycbzOZHYkRVeuVsWqVNOusiPvdB0VyydUuT3ZheZWVd57cgJfH9vIm_SXUD5orRVZrqCS/exec';
         const form = document.forms['submit-to-google-sheet'];
         const msg = document.getElementById('msg');
+        const submitButton = form.querySelector('button[type="submit"]');
 
         form.addEventListener('submit', e => {
             e.preventDefault();
+            if (submitButton) submitButton.disabled = true;
             msg.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending message...';
             msg.style.color = 'var(--secondary)';
             
             fetch(scriptURL, { method: 'POST', body: new FormData(form) })
                 .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`Request failed with status ${response.status}`);
+                    }
                     msg.innerHTML = '<i class="fas fa-check-circle"></i> Message sent successfully!';
                     msg.style.color = 'var(--secondary)';
                     setTimeout(function() {
@@ -912,6 +917,9 @@
                     msg.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Error sending message. Please try again.';
                     msg.style.color = 'var(--text-muted)';
                     console.error('Error!', error.message);
+                })
+                .finally(() => {
+                    if (submitButton) submitButton.disabled = false;
                 });
         });
     </script>

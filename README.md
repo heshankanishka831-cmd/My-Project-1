@@ -45,22 +45,25 @@ Browser (Client)
 
 ## 7. Project Folder Structure
 ```text
-My-Project-1/
+developer-portfolio-cv/
 ├── Images/                  # Profile and project image assets
 ├── pdf/                     # Printable/downloadable CV PDF
 ├── public/
 │   ├── images/              # Publicly served profile cover & photos
 │   └── M H V H K MENIKGE.pdf
+├── tests/
+│   └── verify-portfolio.mjs # Automated portfolio verification tests
 ├── cv.html                  # Printable CV page
 ├── index.html               # Main portfolio page
+├── package.json             # Test script configuration
 ├── style.css                # Complete stylesheet
 └── README.md                # Project documentation
 ```
 
 ## 8. Installation Instructions
 ```bash
-git clone https://github.com/heshankanishka831-cmd/My-Project-1.git
-cd My-Project-1
+git clone https://github.com/heshankanishka831-cmd/developer-portfolio-cv.git
+cd developer-portfolio-cv
 ```
 
 ## 9. Configuration and Environment Setup
@@ -83,11 +86,15 @@ Not applicable (static frontend application).
 - Profile assets are included in `public/images/` and `Images/`.
 
 ## 14. Testing Information
-No automated test suite is configured. Verified manually across desktop and mobile viewport sizes.
+Run the automated verification test suite (Node.js 20+):
+```bash
+npm test
+```
+The test suite checks HTML structure, renamed GitHub repository links, `rel="noopener noreferrer"` attributes on `target="_blank"` links, contact form error handling, and local asset integrity.
 
 ## 15. Future Improvements
 - Add light/dark theme toggle.
-- Add project category filtering.
+- Add end-to-end browser viewport and modal accessibility tests.
 - Integrate a dedicated backend or serverless function for contact form submissions.
 
 ## 16. Author Information
@@ -95,4 +102,4 @@ No automated test suite is configured. Verified manually across desktop and mobi
 - **GitHub:** [heshankanishka831-cmd](https://github.com/heshankanishka831-cmd)
 
 ## 17. GitHub Repository Link
-https://github.com/heshankanishka831-cmd/My-Project-1
+https://github.com/heshankanishka831-cmd/developer-portfolio-cv

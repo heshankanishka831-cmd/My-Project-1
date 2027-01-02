@@ -1,0 +1,9 @@
+{
+  "name": "developer-portfolio-cv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Developer Portfolio & Interactive CV Website",
+  "scripts": {
+    "test": "node --test tests/verify-portfolio.mjs"
+  }
+}
